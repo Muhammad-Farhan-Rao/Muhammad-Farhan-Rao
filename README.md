@@ -1,52 +1,51 @@
-# Hi there 👋, I'm Muhammad Farhan
+![Muhammad Farhan — Software Engineering, AI/ML and Full-Stack Development](profile-banner.svg)
 
-**Software Engineering Student** | AI/ML Enthusiast | Full-Stack Developer
+# Muhammad Farhan
 
-- 🎓 BS Software Engineering at Lahore Garrison University (LGU)
-- 💼 AI Engineering Intern at TARC Solutions
-- 🔭 Currently exploring AI/ML, computer vision, and full-stack development
-- 🌱 Building projects with Python, C++, JavaScript, and TypeScript
+**Software Engineering Student · AI/ML & Computer Vision · Full-Stack Development**
 
----
+I build practical software projects across Python, backend engineering, computer vision, and modern web development. I enjoy turning ideas into working applications and improving them through hands-on implementation, testing, and iteration.
 
-## 🛠️ Tech Stack
+- 🎓 **Education:** BS Software Engineering — Lahore Garrison University
+- 💼 **Experience:** AI Engineering Intern — TARC Solutions
+- 📍 **Location:** Lahore, Pakistan
+- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/muhammad-farhan-58924441b)
+- ✨ **Developer portfolio:** [View my CheckMyGit Bento profile](https://checkmygit.com/Muhammad-Farhan-Rao?template=bento)
 
-**Languages:** Python, C++, JavaScript, TypeScript, HTML/CSS
+## Technical Focus
 
-**Frameworks & Libraries:** Next.js, React, Streamlit, NumPy, Pandas, Matplotlib
+| Area | Technologies |
+|---|---|
+| Programming | Python · C++ · JavaScript · TypeScript |
+| AI, ML & data | Machine Learning · NumPy · Pandas · scikit-learn |
+| Computer vision | OpenCV · Ultralytics YOLO · OCR |
+| Web development | React · Next.js · HTML · CSS · Tailwind CSS |
+| Backend & tooling | FastAPI · Streamlit · Git · GitHub · Vercel |
 
-**AI/ML & Computer Vision:** OpenCV, Ultralytics YOLO, Scikit Learn, Sentence Transformers
-
-**Tools & Platforms:** Git/GitHub, FastAPI, Vercel
-
----
-
-## 💼 Internship Experience
-
-**AI Engineering Intern — TARC Solutions**
-
-- Built AI-powered platforms for lead qualification and past paper intelligence
-- Developed backend services using Python, FastAPI, and Streamlit
-- Worked on OCR, NLP, and machine learning pipelines
-
----
-
-## 🚀 Projects
-
-### [TechNest Store](https://github.com/Muhammad-Farhan-Rao/technest-store)
-
-A small electronics store built with plain HTML, CSS, and JavaScript. Features include search, categories, sorting, product details, a cart that sends orders via WhatsApp, and an admin panel for managing products. Deployed on Vercel.
+## Featured Projects
 
 ### [Past Paper AI](https://github.com/Muhammad-Farhan-Rao/past-paper-AI)
+A Python/FastAPI backend for processing academic past-paper PDFs, extracting question content, organizing question metadata, and exposing search and statistics endpoints.
 
-AI-powered FastAPI backend that extracts mathematics questions from past papers using OCR and PDF parsing. Classifies questions into chapters, topics, and difficulty levels, and provides TF-IDF, Semantic, and Hybrid Similarity Search.
+**Focus:** Python · FastAPI · PDF processing · OCR · scikit-learn
 
-### [TARC Lead Intelligence Platform](https://github.com/Muhammad-Farhan-Rao/tarc-lead-copilot)
+### [TechNest Store](https://github.com/Muhammad-Farhan-Rao/technest-store)
+A responsive electronics storefront with product discovery, a WhatsApp ordering flow, and a protected admin experience backed by Vercel serverless APIs and Blob storage.
 
-A professional lead qualification and research system built with Python and Streamlit. Analyzes company leads, evaluates business potential, generates personalized outreach content, and provides interactive dashboards with CSV/Excel/PDF export.
+**Focus:** JavaScript · HTML/CSS · Serverless APIs · Vercel Blob  
+**Live demo:** [technest-store-phi.vercel.app](https://technest-store-phi.vercel.app)
+
+### [TARC Lead Intelligence](https://github.com/Muhammad-Farhan-Rao/tarc-lead-copilot)
+A Streamlit application for cleaning lead CSVs, applying explainable qualification rules, tracking research completeness, and exporting reports.
+
+**Focus:** Python · Streamlit · Pandas · Analytics
+
+## Current Direction
+
+- Building reliable, maintainable software with clear documentation and tests.
+- Deepening my understanding of AI/ML and computer vision systems.
+- Developing full-stack applications from interface to backend and deployment.
 
 ---
 
-## 📫 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/muhammad-farhan-58924441b/)
+*Always learning. Always building.*
